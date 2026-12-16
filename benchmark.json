@@ -1,0 +1,122 @@
+{
+  "mixed": [
+    {
+      "policy": "fixed-max",
+      "wait": 126.23,
+      "late": 6.81,
+      "hours": 16.67,
+      "fallback": 0
+    },
+    {
+      "policy": "queue-count",
+      "wait": 221,
+      "late": 28.79,
+      "hours": 8.56,
+      "fallback": 0
+    },
+    {
+      "policy": "estimated-work",
+      "wait": 176.53,
+      "late": 22.98,
+      "hours": 7.92,
+      "fallback": 0
+    },
+    {
+      "policy": "adaptive",
+      "wait": 176.53,
+      "late": 22.98,
+      "hours": 7.92,
+      "fallback": 0
+    }
+  ],
+  "reversed": [
+    {
+      "policy": "fixed-max",
+      "wait": 126.23,
+      "late": 6.81,
+      "hours": 16.67,
+      "fallback": 0
+    },
+    {
+      "policy": "queue-count",
+      "wait": 221,
+      "late": 28.79,
+      "hours": 8.56,
+      "fallback": 0
+    },
+    {
+      "policy": "estimated-work",
+      "wait": 620.97,
+      "late": 75.94,
+      "hours": 7.49,
+      "fallback": 0
+    },
+    {
+      "policy": "adaptive",
+      "wait": 221,
+      "late": 28.79,
+      "hours": 8.77,
+      "fallback": 59
+    }
+  ],
+  "blind": [
+    {
+      "policy": "fixed-max",
+      "wait": 126.23,
+      "late": 6.81,
+      "hours": 16.67,
+      "fallback": 0
+    },
+    {
+      "policy": "queue-count",
+      "wait": 221,
+      "late": 28.79,
+      "hours": 8.56,
+      "fallback": 0
+    },
+    {
+      "policy": "estimated-work",
+      "wait": 221,
+      "late": 28.79,
+      "hours": 8.56,
+      "fallback": 0
+    },
+    {
+      "policy": "adaptive",
+      "wait": 221,
+      "late": 28.79,
+      "hours": 8.56,
+      "fallback": 0
+    }
+  ],
+  "uniform": [
+    {
+      "policy": "fixed-max",
+      "wait": 75.23,
+      "late": 0.0,
+      "hours": 16.67,
+      "fallback": 0
+    },
+    {
+      "policy": "queue-count",
+      "wait": 150.7,
+      "late": 29.97,
+      "hours": 8.59,
+      "fallback": 0
+    },
+    {
+      "policy": "estimated-work",
+      "wait": 149.63,
+      "late": 29.33,
+      "hours": 8.64,
+      "fallback": 0
+    },
+    {
+      "policy": "adaptive",
+      "wait": 150.23,
+      "late": 29.68,
+      "hours": 8.62,
+      "fallback": 3.6
+    }
+  ]
+}

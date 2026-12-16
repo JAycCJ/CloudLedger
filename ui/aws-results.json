@@ -1,0 +1,41 @@
+[
+  {
+    "label": "One warm worker",
+    "jobs": 90,
+    "groups": 594000,
+    "wait": 24.74,
+    "total": 24.92,
+    "seconds": 30.55,
+    "perMinute": 176.8,
+    "workerJobs": [
+      90,
+      0
+    ]
+  },
+  {
+    "label": "Scale from 1 to 2",
+    "jobs": 90,
+    "groups": 594000,
+    "wait": 36.47,
+    "total": 36.71,
+    "seconds": 37.5,
+    "perMinute": 144.0,
+    "workerJobs": [
+      56,
+      34
+    ]
+  },
+  {
+    "label": "Two warm workers",
+    "jobs": 90,
+    "groups": 594000,
+    "wait": 24.99,
+    "total": 25.97,
+    "seconds": 28.31,
+    "perMinute": 190.8,
+    "workerJobs": [
+      47,
+      43
+    ]
+  }
+]

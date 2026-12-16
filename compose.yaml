@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports: ["127.0.0.1:8765:8080"]
+    volumes: ["ledger:/app/data"]
+    restart: on-failure
+  worker:
+    build: .
+    command: python worker.py
+    volumes: ["ledger:/app/data"]
+    restart: on-failure
+volumes:
+  ledger:

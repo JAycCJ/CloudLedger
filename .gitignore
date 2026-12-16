@@ -1,0 +1,17 @@
+.venv/
+dist/
+node_modules/
+data/
+*.tfstate*
+.terraform/
+test-results/
+__pycache__/
+.pytest_cache/
+!requirements.txt
+
+.env
+.env.*
+*.pem
+*.tfvars
+*.tfplan
+.DS_Store
