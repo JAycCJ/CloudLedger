@@ -20,6 +20,18 @@ A reviewer sees AUD 996.09 invoiced and AUD 1,992.18 paid. Two lines carry the s
 
 The Sydney backend produced 270 reports matching the local reference on synthetic data. Each configuration ran once. The replay is an offline sensitivity test. Regenerate it with `python -m showcase.build`.
 
+## Reproduce the timing analysis with SQL
+
+Run `python -m cloud.performance` from the repository root with Python 3.10+. The [SQLite query](cloud/performance.sql) reads data loaded from the three archived CSVs. No cloud account or packages are required.
+
+| Capacity | Verified reports | Batch time | P95 queue wait | Second worker's first job |
+|---|---:|---:|---:|---:|
+| One warm worker | 90/90 | 30.55 s | 24.74 s | — |
+| Scale from one to two | 90/90 | 37.50 s | 36.47 s | 26.54 s |
+| Two warm workers | 90/90 | 28.31 s | 24.99 s | 0.68 s |
+
+Two warm workers finished the batch 2.24 seconds sooner than one, but the 95th percentile queue wait was 0.25 seconds longer. For a queue-time target, I would repeat the trials before paying for more capacity. The [regression test](tests/test_performance.py) checks the SQL results against a separate Python calculation.
+
 ## Try it
 
 With Docker Compose installed, run the following commands. The local demo needs no AWS credentials.
